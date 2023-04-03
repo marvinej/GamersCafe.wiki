@@ -7,3 +7,4 @@
 ** [[MC Command List]]
 ** [[MC Ranks]]
 ** [[Redstone Handbook]]
+** [[Land Claims]]
