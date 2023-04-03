@@ -111,35 +111,4 @@ As this is a PG server, it should go without saying that any skin or username th
 
 ===Lost/Stolen Items===
 Due to the nature of in game items, we cannot replace lost or stolen items. Whether a player has lost (ie. dropped into the void) an item or had an item stolen (ie. a trusted player took it from a chest), we are unable to recover such items. This is because there are too many ways for players to abuse a replacement system, and there is no way to determine exactly if/how an item was lost/stolen. We recommend only giving /trust access to players you know and trust. 
-----
-==Content Creator Rules==
-===General===
-Anyone who is approved for a creator role should know that community members may look up to the actions you do, so we ask our creators to be on their best behaviors. As such, any actions that go against the general community guidelines could result in removal or a ban. Most of our standard community guidelines apply to our creators, with some exceptions onlined below. Using common sense will ensure that you will not have any issues as a creator. With that said, not all creators have common sense, so please familiarize yourself with all community rules.
-
-===Application Requirements===
-Before applying for a creator rank, please ensure you meet the following criteria:
-1.	You actively play on and record/stream on the Gamer’s Café Network.
-2.	You have a good video/stream quality including good graphics and a good mic.
-3.	You streams/videos meet all of our community guidelines.
-4.	You do not have any recent bans or punishments involving harassment, bullying, or other toxic behaviors.
-IF YOU DO NOT HAVE ANY REGULAR VIDEOS OR STREAMS ON GAMER’S CAFÉ, DO NOT APPLY!
-
-===Things to include on your application:===
-1.	Make sure your videos or streams are archived and publicly available. Anyone who hides their videos or streams will not be approved.
-2.	Make sure that you include a link to your YouTube or Twitch channel, and any social media sites you'd like us to see.
-3.	Include a little bit about yourself, and why you are applying.
-How to apply
-You can apply for a creator role by creating a ticket under the “Creator” category at: https://gamerscafe.win/support/
-
-===Applying and Term Length===
-While everyone can openly apply for the creator program, we ask that you only apply if you take creating seriously. We give many creators the benefit of the doubt, but expect them all to want to succeed and grow. Getting a creator rank will not mean you will grow your following, only you can do that by making good content. Creating a video or two does not make you a creator, and we often times ignore applications from people who don't regularly create content. Even if you only have a few viewers on your streams or videos, we'd rather approve people with dozens of videos than one video with tons of views. While we typically do not remove ranks from approved creators, there are many reasons you could lose access due to content or inactivity.
-
-===Advertising Videos and Streams===
-First and foremost, only post links to videos and streams that are on the Gamer’s Café network servers. While you can feel free to play other games and servers, do not advertise those streams or videos on our network. Anyone with a Twitch or YouTube rank should be able to post links to their videos and streams on the servers without being blocked by any advertising filters. We ask our creators to limit the frequency that they post their links into chat out of respect for the community. If you plan to play on a particular server we ask you to only post links there, rather than going to every server. While you won't be punished if you do go to each server, the community members may not appreciate the spam and could hurt your viewership.
-
-===Swearing and Inappropriate Behavior===
-We offer our creators freedom to do as they wish on their streams, as long as what they do within our community follows our guidelines. This means if a creator swears or says inappropriate things on their streams, it will only be problematic if it spills into chat or voice services provided by Gamer’s Café. Basic community rules still apply such as toxicity, harassment, discrimination/hate speech, or other extreme topics that are adult in nature. Any creators caught doing anything that violates any of the extreme items listed above will result in a ban and loss of creator roles forever.
-
-===Content Types and Frequency===
-We don't have any minimum requirements for the frequency at which creators make content on our network. However, as stated above, creators promoting their content must only do so on Gamer’s Café related content. Creators who are approved for the program and promote other games or services risk losing access to their rank. Creators who also create content that is strictly adult or grotesque in nature also risk losing access to their rank. Creators who go inactive normally will be able to retain their creator ranks, but upon extreme cases may have to reapply.
 
