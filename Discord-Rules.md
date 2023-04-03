@@ -1,4 +1,5 @@
 **GAMERS CAFE NETWORKS RULES**
+
 No spam or self-promotion. Advertising Non Gamer's Cafe Network affiliated links, including websites and discord links, are not allowed. You are only allowed to post your YouTube or Twitch links if you are streaming on our network or have a specific agreement with us. This includes DMs to others.
 
 Threats towards any member on the server will not be tolerated. This goes for any threats to slow, crash, or attack the server. Threats of DDoSing the server will result in a permanent ban. Threatening to harm another player or staff member will result in a permanent ban.
