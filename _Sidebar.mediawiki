@@ -1,0 +1,7 @@
+* Community
+** [[Discord Rules]]
+* Minecraft Java
+** [[Java Rules]]
+** [[MC Command List]]
+** [[MC Ranks]]
+** [[Redstone Handbook]]
