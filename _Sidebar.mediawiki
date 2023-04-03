@@ -1,6 +1,6 @@
 * Community
-** [[Discord Rules]]
 ** [[Game Servers]]
+** [[Discord Rules]]
 ** [[Content Creator Rules]]
 * Minecraft Java
 ** [[Java Rules]]
