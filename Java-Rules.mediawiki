@@ -1,6 +1,7 @@
 __NOTOC__
 =='''Intro'''==
 In this article, we will be laying out the fundamental server and community rules and guidelines. By no means is this list comprehensive and you will not find every last scenario listed. Please use your best judgement when playing on the server. Just because a specific action is not covered below does not mean we do not reserve the right to punish depending on the violation. Most of our rules are "common sense", meaning don't say and do things that would get you in trouble in the real world. 
+----
 ==General Rules==
 ===Ban Appeals===
 Violations of our community rules and guidelines may result in a temporary or permanent ban from related services, including game servers, website accounts, and Discord servers. If you are banned from any of these services, you will need to create a ban appeal at https://gamerscafe.win/support/
@@ -42,7 +43,7 @@ Being disrespectful towards any community member, or member of our staff team, i
 
 ===Account Sharing===
 We do not allow the use of shared accounts on our server network. This includes, but is not limited to, third party websites and shared account services, sharing account credentials with friends, using bots or other software to access our network. While we cannot stop players from sharing accounts, remember that it is EXTREMELY DANGEROUS to share your account login credentials. This can lead to the loss of your account, and possibly other services as well. If we detect any players sharing accounts, all accounts will be banned.
-
+----
 ==Server Specific Rules==
 ===Griefing===
 In general griefing is not allowed, especially when it is done purposely with the goal of causing damage. Griefing includes creating cobblemonsters near, or obstructing other players' claims.
@@ -110,7 +111,7 @@ As this is a PG server, it should go without saying that any skin or username th
 
 ===Lost/Stolen Items===
 Due to the nature of in game items, we cannot replace lost or stolen items. Whether a player has lost (ie. dropped into the void) an item or had an item stolen (ie. a trusted player took it from a chest), we are unable to recover such items. This is because there are too many ways for players to abuse a replacement system, and there is no way to determine exactly if/how an item was lost/stolen. We recommend only giving /trust access to players you know and trust. 
-
+----
 ==Content Creator Rules==
 ===General===
 Anyone who is approved for a creator role should know that community members may look up to the actions you do, so we ask our creators to be on their best behaviors. As such, any actions that go against the general community guidelines could result in removal or a ban. Most of our standard community guidelines apply to our creators, with some exceptions onlined below. Using common sense will ensure that you will not have any issues as a creator. With that said, not all creators have common sense, so please familiarize yourself with all community rules.
