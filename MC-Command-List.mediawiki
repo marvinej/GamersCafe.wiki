@@ -1,0 +1,70 @@
+Welcome to our community! Here's a handy list of basic commands that are accessible to everyone. While this list may not cover all available commands, it's a great starting point to get you started on your gaming adventures. Please note that the list of commands is subject to change as we continue to improve and expand our community. So dive in, explore, and enjoy the gaming experience with us!
+==Command List==
+{| class="wikitable" 
+|-
+! Command
+! Purpose
+! Alts
+! Notes
+|-
+| /afk
+| notifies chat that you are afk
+| 
+| 
+|-
+| /balance
+| Check your economy balance
+| /bal /money
+| 
+|-
+| /balancetop
+| Check who the richest players are
+| /baltop
+| 
+|-
+| /sethome base
+| Sets the location you are currently standing in to your base. Return to it with /home base
+| 
+| you can replace base with any placeholder name to have multiple /home locations.
+|-
+| /home base
+| Go to your home/base.
+| 
+| base is a placeholder you can choose whatever name you like. use /homes to see all of your home locations
+|-
+| /homes
+| list all of your saved home locations
+| 
+| 
+
+
+
+/disposal
+/home
+/kit
+/kit claim
+/kit stonetools
+/kit trees
+/mail
+/me
+/motd
+/msg
+/pay
+/sethome
+/spawn
+/tpa
+/tpacancel
+/tpaccept
+/tpdeny
+/updatecheck
+false
+/warps
+/warp crenchant
+/warp egrinder
+/warp list
+/warp shoppingdistrict
+/warp tutorial
+/rtp
+/claimbook
+/claims
+/createclaims
