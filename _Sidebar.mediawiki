@@ -8,3 +8,4 @@
 ** [[MC Ranks]]
 ** [[Redstone Handbook]]
 ** [[Land Claims]]
+** [[FAQ Administrators]]
