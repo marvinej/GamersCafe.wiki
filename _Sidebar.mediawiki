@@ -5,7 +5,7 @@
 * Minecraft Java
 ** [[Java Rules]]
 ** [[MC Command List]]
-** [[MC Ranks]]
+** [[Glowstone Rank]]
 ** [[Redstone Handbook]]
 ** [[Land Claims]]
 ** [[FAQ Administrators]]
