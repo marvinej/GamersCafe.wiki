@@ -6,6 +6,6 @@
 ** [[Java Rules]]
 ** [[MC Command List]]
 ** [[Glowstone Rank]]
-** [[Redstone Handbook]]
+** [[Redstone Rank]]
 ** [[Land Claims]]
 ** [[FAQ Administrators]]
