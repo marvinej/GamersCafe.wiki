@@ -1,4 +1,4 @@
-# Glowstone
+# Glowston
 
 Congratulations on upgrading to the Glowstone rank in Minecraft! Below are the commands and instructions you need to start using your new premium features:
 
