@@ -1,4 +1,4 @@
-# Redstone Rank Commands and Instructions
+# Redstone Rank Commands and Instruction
 ## Fly in Owned Claims
 
     Use the command /claimfly to enable creative flight within your owned claims.
