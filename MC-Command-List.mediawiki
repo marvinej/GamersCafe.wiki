@@ -1,4 +1,4 @@
-wWelcome to our community! Here's a handy list of basic commands that are accessible to everyone. While this list may not cover all available commands, it's a great starting point to get you started on your gaming adventures. Please note that the list of commands is subject to change as we continue to improve and expand our community. So dive in, explore, and enjoy the gaming experience with us!
+Welcome to our community! Here's a handy list of basic commands that are accessible to everyone. While this list may not cover all available commands, it's a great starting point to get you started on your gaming adventures. Please note that the list of commands is subject to change as we continue to improve and expand our community. So dive in, explore, and enjoy the gaming experience with us!
 ==Command List==
 {| class="wikitable" 
 |-
