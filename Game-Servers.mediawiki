@@ -1,2 +1,2 @@
-* Minecraft Java
+* Minecraft Java Modded FTB Unstable 1.20.1
 ** IP: play.gamerscafe.win
