@@ -4,6 +4,7 @@
 ** [[Content Creator Rules]]
 * Minecraft Java
 ** [[Java Rules]]
+** [[FTB-Banned-Items]]
 ** [[MC Command List]]
 ** [[Glowstone Rank]]
 ** [[Redstone Rank]]
